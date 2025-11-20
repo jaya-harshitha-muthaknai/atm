@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Statement</title>
+</head>
+
+<body>
+
+    <center><h2>Deposit</h2>
+
+    <table border="1">
+        <tr>
+            <th>Amount</th>
+            <th>Date / Time</th>
+        </tr>
+      
+        
+        {% for i in deposit_statementsdata %}
+
+        <tr>
+          <td>₹{{i[0]}}</td>
+          <td>₹{{i[1]}}</td>
+            
+        </tr>
+        {% endfor %}
+
+    </table>
+    </center>
+
+    <center><h2>Withdraw</h2>
+
+    <table border="1">
+        <tr>
+
+            <th>Amount</th>
+            <th>Date / Time</th>
+        </tr>
+        {% for i in withdraw_statementsdata %}
+
+        <tr>
+      
+            <td>₹{{i[0]}}</td>
+            <td>₹{{i[1]}}</td>
+        </tr>
+        {% endfor %}
+
+
+    </table>
+    </center>
+
+</body>
+</html>

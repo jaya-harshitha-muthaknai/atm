@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Depoist</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        /* Gradient Background */
+        body {
+            background: linear-gradient(135deg, #ea4959, #fb4edf);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        /* Form Card */
+        .container {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+        }
+
+        .form-box {
+            background: #ffffff;
+            padding: 35px 40px;
+            width: 360px;
+            border-radius: 18px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+            animation: fadeIn 0.7s ease-in-out;
+        }
+
+        /* Title */
+        h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #333;
+        }
+
+        /* Labels */
+        label {
+            display: block;
+            margin: 12px 0 6px;
+            font-weight: 600;
+            color: #555;
+        }
+
+        /* Inputs */
+        input {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #ccc;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            transition: 0.3s;
+        }
+
+        input:focus {
+            border-color: #00b09b;
+            box-shadow: 0 0 10px rgba(0, 176, 155, 0.3);
+            outline: none;
+        }
+
+        /* Button */
+        .btn {
+            width: 100%;
+            padding: 12px;
+            background: linear-gradient(135deg, #ff512f, #dd2476);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            margin-top: 10px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+        }
+
+        /* Signup Link */
+        .signup-text {
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        .signup-text a {
+            color: #dd2476;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .signup-text a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <form method="POST" class="form-box">
+            <h2>Withdraw</h2>
+            
+            <label for="amount">Amount :</label>
+            <input type="number" name="amount" placeholder="Enter your amount" required>
+
+
+            <button type="submit" class="btn">Withdraw money</button>
+        </form>
+    </div>
+</body>
+
+</html>

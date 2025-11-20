@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATM Dashboard</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #81e1f5, #dc5213);
+            display: flex;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 250px;
+            height: 100vh;
+            background: rgba(255, 255, 255, 0.692);
+            backdrop-filter: blur(12px);
+            padding: 25px 20px;
+            color: white;
+            position: fixed;
+            left: 0;
+            top: 0;
+            border-right: 2px solid rgba(255, 255, 255, 0.2);
+            animation: slideIn 0.6s ease-in-out;
+        }
+
+        /* Title */
+        .sidebar h2 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        /* Nav Items */
+        .sidebar ul {
+            list-style: none;
+        }
+
+        .sidebar ul li {
+            margin: 18px 0;
+        }
+
+        .sidebar ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            padding: 12px;
+            display: block;
+            border-radius: 8px;
+            transition: 0.3s ease;
+            background: rgba(255, 255, 255, 0.12);
+        }
+
+        .sidebar ul li a:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: translateX(5px);
+        }
+
+        /* Dangerous item */
+        .sidebar ul .danger a {
+            background: #ff1744;
+        }
+
+        .sidebar ul .danger a:hover {
+            background: #d50000;
+        }
+
+        /* Main content */
+        .main-content {
+            margin-left: 250px;
+            padding: 40px;
+            width: 100%;
+            color: white;
+        }
+
+        .main-content h1 {
+            font-size: 34px;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="sidebar">
+        <h2>ATM APP</h2>
+        {{username}}
+
+        <ul>
+            <li><a href="{{url_for('deposit')}}">Deposit</a></li>
+            <li><a href="{{url_for('withdraw')}}">Withdraw</a></li>
+            <li><a href="{{url_for('balance')}}">Balance</a></li>
+            <li><a href="{{url_for('user_statements')}}">Statements</a></li>
+            <li><a href="{{url_for('logout')}}">Logout</a></li>
+            <li class="danger"><a href="{{url_for('delete_account')}}">Delete Account</a></li>
+        </ul>
+    </div>
+
+    <div class="main-content">
+        <h1>Welcome to Your Dashboard</h1>
+        <p>Select an option from the menu.</p>
+    </div>
+</body>
+
+</html>
